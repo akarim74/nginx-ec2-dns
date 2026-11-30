@@ -1,0 +1,39 @@
+# AWS credentials
+.aws/
+credentials
+aws-credentials.json
+*accessKeys.csv
+
+# SSH keys and private certificates
+.ssh/
+*.pem
+*.key
+*.ppk
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+secrets.json
+
+# NGINX logs
+*.log
+logs/
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.swp
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
